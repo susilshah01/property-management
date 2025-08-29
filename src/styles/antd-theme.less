@@ -1,0 +1,239 @@
+// Ant Design Theme Customizations
+// This file contains LESS variables and custom styles for Ant Design components
+
+// Primary color customization
+@primary-color: #7A41F7; // Purple primary color
+@link-color: @primary-color;
+@success-color: #52c41a;
+@warning-color: #faad14;
+@error-color: #ff4d4f;
+@font-size-base: 14px;
+@heading-color: rgba(0, 0, 0, 0.85);
+@text-color: rgba(0, 0, 0, 0.65);
+@text-color-secondary: rgba(0, 0, 0, 0.45);
+@disabled-color: rgba(0, 0, 0, 0.25);
+@border-radius-base: 10px;
+@border-color-base: #d9d9d9;
+@border-color-split: hsv(0, 0, 94%);
+@background-color-light: hsv(0, 0, 98%);
+@background-color-base: hsv(0, 0, 96%);
+@box-shadow-base: 0 3px 6px -4px rgba(0, 0, 0, 0.12), 0 6px 16px 0 rgba(0, 0, 0, 0.08), 0 9px 28px 8px rgba(0, 0, 0, 0.05);
+
+// Layout
+@layout-body-background: #F6F7FB;
+@layout-header-background: #fff;
+@layout-header-height: 64px;
+@layout-header-padding: 0 24px;
+@layout-footer-padding: 24px 50px;
+@layout-sider-background: #fff;
+@layout-trigger-height: 48px;
+@layout-trigger-background: #002140;
+@layout-trigger-color: #fff;
+@layout-zero-trigger-width: 36px;
+@layout-zero-trigger-height: 42px;
+
+// Menu
+@menu-item-height: 48px;
+@menu-item-group-title-color: @heading-color;
+@menu-item-vertical-margin: 6px;
+@menu-item-font-size: 15px;
+@menu-item-boundary-margin: 8px;
+@menu-item-padding-horizontal: 20px;
+@menu-collapsed-width: 80px;
+@menu-bg: #fff;
+@menu-popup-bg: #fff;
+@menu-item-color: @text-color;
+@menu-highlight-color: @primary-color;
+@menu-item-active-bg: @primary-color;
+@menu-item-active-border-width: 3px;
+@menu-item-group-title-font-size: @font-size-base;
+
+// Button
+@btn-height-base: 40px;
+@btn-height-lg: 48px;
+@btn-height-sm: 32px;
+@btn-padding-horizontal-base: 15px;
+@btn-padding-horizontal-lg: 15px;
+@btn-padding-horizontal-sm: 7px;
+@btn-font-weight: 500;
+@btn-border-radius-base: @border-radius-base;
+@btn-border-radius-sm: @border-radius-base;
+@btn-border-width-base: 1px;
+@btn-border-style-base: solid;
+@btn-shadow: 0 2px 0 rgba(0, 0, 0, 0.015);
+@btn-primary-shadow: 0 2px 0 rgba(0, 0, 0, 0.045);
+@btn-text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.12);
+
+// Input
+@input-height-base: 40px;
+@input-height-lg: 48px;
+@input-height-sm: 32px;
+@input-padding-horizontal: 11px;
+@input-padding-horizontal-base: @input-padding-horizontal;
+@input-padding-horizontal-sm: 7px;
+@input-padding-horizontal-lg: 11px;
+@input-padding-vertical-base: 4px;
+@input-padding-vertical-sm: 1px;
+@input-padding-vertical-lg: 6px;
+@input-placeholder-color: hsv(0, 0, 75%);
+@input-color: @text-color;
+@input-border-color: @border-color-base;
+@input-bg: #fff;
+@input-addon-bg: @background-color-light;
+@input-hover-border-color: @primary-color;
+@input-focus-border-color: @primary-color;
+@input-focus-box-shadow: 0 0 0 2px fade(@primary-color, 20%);
+
+// Card
+@card-head-color: @heading-color;
+@card-head-background: transparent;
+@card-head-font-size: 16px;
+@card-head-font-size-sm: 14px;
+@card-head-padding: 16px 24px;
+@card-head-padding-sm: 8px 12px;
+@card-head-height: 56px;
+@card-head-height-sm: 36px;
+@card-inner-head-padding: 12px 24px;
+@card-padding-base: 20px;
+@card-padding-base-sm: 12px;
+@card-actions-background: @background-color-light;
+@card-actions-li-margin: 12px 0;
+@card-skeleton-bg: #cfd8dc;
+@card-background: #fff;
+@card-shadow: 0 2px 8px #f0f1f2;
+@card-radius: @border-radius-base;
+@card-head-tabs-margin-bottom: -17px;
+@card-head-extra-color: @text-color;
+
+// Table
+@table-header-bg: #f9fafb;
+@table-header-color: #374151;
+@table-header-sort-bg: @background-color-base;
+@table-body-sort-bg: rgba(0, 0, 0, 0.01);
+@table-row-hover-bg: @background-color-base;
+@table-selected-row-color: inherit;
+@table-selected-row-bg: #ffeaa7;
+@table-body-selected-sort-bg: @table-selected-row-bg;
+@table-selected-row-hover-bg: darken(@table-selected-row-bg, 2%);
+@table-expanded-row-bg: #fbfbfb;
+@table-padding-vertical: 16px;
+@table-padding-horizontal: 16px;
+@table-padding-vertical-md: 12px;
+@table-padding-horizontal-md: 8px;
+@table-padding-vertical-sm: 8px;
+@table-padding-horizontal-sm: 8px;
+@table-border-color: @border-color-split;
+@table-border-radius-base: @border-radius-base;
+@table-footer-bg: @background-color-light;
+@table-footer-color: @heading-color;
+@table-header-bg-sm: @table-header-bg;
+@table-font-size: @font-size-base;
+@table-font-size-md: @table-font-size;
+@table-font-size-sm: @table-font-size;
+
+// Form
+@label-required-color: #ef4444;
+@label-color: #374151;
+@form-warning-input-bg: @input-bg;
+@form-item-margin-bottom: 24px;
+@form-item-trailing-colon: true;
+@form-vertical-label-padding: 0 0 8px;
+@form-vertical-label-margin: 0;
+@form-item-label-font-size: 14px;
+@form-item-label-height: 32px;
+@form-item-label-colon-margin-right: 8px;
+@form-item-label-colon-margin-left: 2px;
+@form-error-input-bg: @input-bg;
+
+// Custom component styles
+.ant-layout-header {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.ant-menu-horizontal {
+  border-bottom: none;
+}
+
+// Sidebar menu styling
+.ant-menu-inline .ant-menu-item {
+  height: 48px;
+  border-radius: 8px;
+  margin: 6px 12px;
+  font-size: 15px;
+  
+  &.ant-menu-item-selected {
+    background-color: @primary-color !important;
+    
+    a, span {
+      color: #ffffff !important;
+    }
+    
+    .material-symbols-outlined {
+      color: #ffffff !important;
+    }
+  }
+  
+  &:hover {
+    background-color: fade(@primary-color, 10%);
+  }
+}
+
+// Collapsed sidebar menu styling
+.ant-menu-inline-collapsed .ant-menu-item {
+  &.ant-menu-item-selected {
+    background-color: @primary-color !important;
+    
+    .ant-menu-item-icon,
+    .material-symbols-outlined {
+      color: #ffffff !important;
+    }
+  }
+  
+  &:hover {
+    background-color: fade(@primary-color, 10%);
+  }
+}
+
+.ant-card {
+  border-radius: @border-radius-base;
+  box-shadow: 0 2px 8px #f0f1f2 !important;
+}
+
+.ant-btn {
+  border-radius: @border-radius-base;
+  font-weight: @btn-font-weight;
+}
+
+.ant-input,
+.ant-select-selector {
+  border-radius: @border-radius-base;
+}
+
+.ant-table {
+  .ant-table-thead > tr > th {
+    background: @table-header-bg;
+    color: @table-header-color;
+    font-weight: 600;
+  }
+}
+
+// Custom utility classes
+.gradient-bg {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.primary-gradient {
+  background: linear-gradient(135deg, @primary-color 0%, lighten(@primary-color, 10%) 100%);
+}
+
+.shadow-sm {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.shadow-md {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
