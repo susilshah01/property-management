@@ -85,3 +85,9 @@ export const PropertyChart = () => {
 
 export default PropertyChart;
 
+
+
+
+
+
+

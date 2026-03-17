@@ -156,10 +156,22 @@
 
 // Sidebar menu styling
 .ant-menu-inline .ant-menu-item {
-  height: 48px;
-  border-radius: 8px;
-  margin: 6px 12px;
-  font-size: 15px;
+  height: 48px !important;
+  line-height: 48px !important;
+  margin: 4px 8px !important;
+  border-radius: 8px !important;
+  font-size: 16px !important;
+  
+  a, span {
+    color: #4B5563 !important;
+    font-size: 16px !important;
+  }
+  
+  .material-symbols-outlined {
+    font-size: 24px !important;
+    margin-right: 12px !important;
+    color: #4B5563 !important;
+  }
   
   &.ant-menu-item-selected {
     background-color: @primary-color !important;
@@ -180,10 +192,30 @@
 
 // Collapsed sidebar menu styling
 .ant-menu-inline-collapsed .ant-menu-item {
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+  
+  .ant-menu-item-icon {
+    margin-inline-end: 0 !important;
+    overflow: hidden !important;
+    
+    .material-symbols-outlined {
+      font-size: 24px !important;
+      color: #4B5563 !important;
+    }
+  }
+  
+  .material-symbols-outlined {
+    font-size: 24px !important;
+    margin-right: 0 !important;
+    color: #4B5563 !important;
+  }
+  
   &.ant-menu-item-selected {
     background-color: @primary-color !important;
     
-    .ant-menu-item-icon,
+    .ant-menu-item-icon .material-symbols-outlined,
     .material-symbols-outlined {
       color: #ffffff !important;
     }
@@ -236,4 +268,67 @@
 
 .shadow-lg {
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+// Fix horizontal overflow in content areas
+.ant-table-wrapper {
+  overflow-x: auto !important;
+  max-width: 100% !important;
+}
+
+.ant-table {
+  min-width: 800px !important;
+}
+
+// Prevent horizontal overflow in main content
+.ant-layout-content {
+  overflow-x: hidden !important;
+}
+
+// Responsive design fixes
+@media (max-width: 768px) {
+  .ant-layout-sider {
+    position: fixed !important;
+    left: -200px !important;
+    z-index: 1000 !important;
+    transition: left 0.3s !important;
+    
+    &.ant-layout-sider-collapsed {
+      left: -80px !important;
+    }
+  }
+  
+  .ant-layout {
+    margin-left: 0 !important;
+  }
+  
+  .ant-layout-header {
+    left: 0 !important;
+    padding-inline: 16px !important;
+  }
+  
+  .ant-layout-content {
+    padding: 16px !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .ant-table-wrapper {
+    overflow-x: auto !important;
+  }
+  
+  .ant-card {
+    margin-bottom: 16px !important;
+  }
+}
+
+// Fix filter responsiveness
+@media (max-width: 768px) {
+  .filters-container {
+    .ant-select,
+    .ant-picker,
+    .ant-input {
+      min-width: 100% !important;
+    }
+  }
 }

@@ -305,12 +305,12 @@ const AllListings: React.FC = () => {
       {/* Filters */}
       <Card style={{ marginBottom: '24px' }}>
         <div style={{ 
-          display: 'grid', 
-          gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', 
+          display: 'flex',
+          flexWrap: 'wrap',
           gap: '16px',
           alignItems: 'end'
         }}>
-          <div>
+          <div style={{ minWidth: '180px' }}>
             <label style={{ 
               display: 'block', 
               marginBottom: '8px', 
@@ -335,7 +335,7 @@ const AllListings: React.FC = () => {
             </Select>
           </div>
 
-          <div>
+          <div style={{ minWidth: '160px' }}>
             <label style={{ 
               display: 'block', 
               marginBottom: '8px', 
@@ -359,7 +359,7 @@ const AllListings: React.FC = () => {
             </Select>
           </div>
 
-          <div>
+          <div style={{ minWidth: '120px' }}>
             <label style={{ 
               display: 'block', 
               marginBottom: '8px', 
@@ -383,7 +383,7 @@ const AllListings: React.FC = () => {
             </Select>
           </div>
 
-          <div>
+          <div style={{ minWidth: '140px' }}>
             <label style={{ 
               display: 'block', 
               marginBottom: '8px', 
@@ -400,7 +400,7 @@ const AllListings: React.FC = () => {
             />
           </div>
 
-          <div>
+          <div style={{ minWidth: '140px' }}>
             <label style={{ 
               display: 'block', 
               marginBottom: '8px', 
@@ -417,13 +417,13 @@ const AllListings: React.FC = () => {
             />
           </div>
 
-          <div style={{ display: 'flex', gap: '8px' }}>
+          <div style={{ display: 'flex', gap: '8px', minWidth: '320px', flex: '1' }}>
             <Input
               placeholder="Search anything..."
               prefix={<SearchOutlined style={{ color: '#9ca3af' }} />}
               value={searchText}
               onChange={(e) => handleSearch(e.target.value)}
-              style={{ flex: 1, minWidth: '300px' }}
+              style={{ flex: 1 }}
             />
             <Button 
               type="primary" 

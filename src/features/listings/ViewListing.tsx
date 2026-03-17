@@ -160,7 +160,7 @@ const ViewListing: React.FC = () => {
                   fontWeight: '500'
                 }}
               >
-                Inquire
+              Delete
               </Button>
               <Button 
                 style={{ 
@@ -169,7 +169,7 @@ const ViewListing: React.FC = () => {
                   borderRadius: '6px'
                 }}
               >
-                View Description
+                View Complaints
               </Button>
             </div>
           </Card>

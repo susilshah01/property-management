@@ -14,10 +14,10 @@ const CustomerDashboard = () => {
   const { logout } = useAuth();
 
   const sidebarItems = [
-    { icon: '🏠', label: 'Emirates', active: false },
-    { icon: '📍', label: 'District', active: false },
-    { icon: '🏢', label: 'Developer', active: true },
-    { icon: '⚙️', label: 'More', active: false }
+    { icon: 'location_city', label: 'Emirates', active: false },
+    { icon: 'place', label: 'District', active: false },
+    { icon: 'business', label: 'Developer', active: true },
+    { icon: 'more_horiz', label: 'More', active: false }
   ];
 
   const emiratesData = [
@@ -146,9 +146,13 @@ const CustomerDashboard = () => {
             }}
             onClick={() => handleSidebarClick(item)}
           >
-            <div style={{ fontSize: '18px', marginBottom: '2px' }}>
+            <span className="material-symbols-outlined" style={{ 
+              fontSize: '24px', 
+              marginBottom: '2px',
+              color: item.active ? '#fff' : '#6b7280'
+            }}>
               {item.icon}
-            </div>
+            </span>
             <Text style={{ 
               fontSize: '8px', 
               color: item.active ? '#fff' : '#6b7280',
@@ -818,6 +822,12 @@ const CustomerDashboard = () => {
 };
 
 export default CustomerDashboard;
+
+
+
+
+
+
 
 
 

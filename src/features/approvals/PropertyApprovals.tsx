@@ -316,13 +316,13 @@ const PropertyApprovals: React.FC = () => {
 
       {/* Filters */}
       <Card style={{ marginBottom: '24px' }}>
-        <div style={{ 
-          display: 'grid', 
-          gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', 
+        <div className="filters-container" style={{ 
+          display: 'flex',
+          flexWrap: 'wrap',
           gap: '16px',
           alignItems: 'end'
         }}>
-          <div>
+          <div style={{ minWidth: '180px' }}>
             <label style={{ 
               display: 'block', 
               marginBottom: '8px', 
@@ -347,7 +347,7 @@ const PropertyApprovals: React.FC = () => {
             </Select>
           </div>
 
-          <div>
+          <div style={{ minWidth: '160px' }}>
             <label style={{ 
               display: 'block', 
               marginBottom: '8px', 
@@ -371,7 +371,7 @@ const PropertyApprovals: React.FC = () => {
             </Select>
           </div>
 
-          <div>
+          <div style={{ minWidth: '120px' }}>
             <label style={{ 
               display: 'block', 
               marginBottom: '8px', 
@@ -394,7 +394,7 @@ const PropertyApprovals: React.FC = () => {
             </Select>
           </div>
 
-          <div>
+          <div style={{ minWidth: '240px' }}>
             <label style={{ 
               display: 'block', 
               marginBottom: '8px', 
@@ -402,41 +402,31 @@ const PropertyApprovals: React.FC = () => {
               fontWeight: '500',
               color: '#374151'
             }}>
-              From:
+              Date Range:
             </label>
-            <DatePicker 
+            <RangePicker 
               style={{ width: '100%' }}
-              placeholder="MM/DD/YYYY"
+              placeholder={['From Date', 'To Date']}
               format="MM/DD/YYYY"
-              onChange={handleDateFromChange}
+              onChange={(dates, dateStrings) => {
+                if (dates) {
+                  setDateFrom(dateStrings[0]);
+                  setDateTo(dateStrings[1]);
+                } else {
+                  setDateFrom(undefined);
+                  setDateTo(undefined);
+                }
+              }}
             />
           </div>
 
-          <div>
-            <label style={{ 
-              display: 'block', 
-              marginBottom: '8px', 
-              fontSize: '14px', 
-              fontWeight: '500',
-              color: '#374151'
-            }}>
-              To:
-            </label>
-            <DatePicker 
-              style={{ width: '100%' }}
-              placeholder="MM/DD/YYYY"
-              format="MM/DD/YYYY"
-              onChange={handleDateToChange}
-            />
-          </div>
-
-          <div style={{ display: 'flex', gap: '8px' }}>
+          <div style={{ display: 'flex', gap: '8px', minWidth: '320px', flex: '1' }}>
             <Input
               placeholder="Search anything..."
               prefix={<SearchOutlined style={{ color: '#9ca3af' }} />}
               value={searchText}
               onChange={(e) => handleSearch(e.target.value)}
-              style={{ flex: 1, minWidth: '300px' }}
+              style={{ flex: 1 }}
             />
             <Button 
               type="primary" 

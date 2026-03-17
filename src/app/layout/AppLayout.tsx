@@ -697,7 +697,9 @@ const AppLayout = ({ collapsed: initialCollapsed = false, children }: AppLayoutP
             padding: isOnChatPage ? 0 : 24,
             background: '#ffffff',
             minHeight: 'calc(100vh - 64px)',
+            height: 'calc(100vh - 64px)',
             overflow: 'auto',
+            overflowX: 'hidden',
           }}
         >
           {children || <Outlet />}
